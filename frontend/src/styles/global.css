@@ -1,0 +1,16 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef3f9;
+    color: #1e293b;
+}
+
+button {
+    cursor: pointer;
+    transition: 0.3s;
+}
