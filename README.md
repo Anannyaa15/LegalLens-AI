@@ -5,6 +5,7 @@
 LegalLens AI helps users analyze lengthy legal contracts within seconds by generating AI-powered summaries, identifying legal risks, extracting important clauses, performing semantic search, and providing an interactive AI chat assistant for contract-related queries.
 
 ---
+test live at :https://legal-lens-ai-drab.vercel.app/
 
 # ✨ Features
 
