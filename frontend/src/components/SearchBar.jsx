@@ -1,5 +1,5 @@
 import { useState } from "react";
-import axios from "axios";
+import API from "../services/api";
 
 function SearchBar({ contractText }) {
 
@@ -17,9 +17,8 @@ function SearchBar({ contractText }) {
 
         try {
 
-            const response = await axios.post(
-
-                "http://127.0.0.1:8000/search",
+            const response = await API.post(
+                       "/search",
 
                 {
 

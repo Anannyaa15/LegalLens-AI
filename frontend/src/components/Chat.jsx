@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import axios from "axios";
+import API from "../services/api";
 
 function Chat({ contractText }) {
 
@@ -45,9 +45,8 @@ function Chat({ contractText }) {
 
         try {
 
-            const response = await axios.post(
-
-                "http://127.0.0.1:8000/chat",
+            const response = await API.post(
+                     "/chat",
 
                 {
 

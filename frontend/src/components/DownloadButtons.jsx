@@ -2,12 +2,9 @@ function DownloadButtons() {
 
     const downloadCSV=()=>{
 
-        window.open(
-
-            "http://127.0.0.1:8000/download-report"
-
-        );
-
+       window.open(
+    "https://legallens-ai-backend.onrender.com/download-report"
+);
     }
 
     return(
